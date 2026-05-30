@@ -1,0 +1,43 @@
+*
+{
+    margin:0;
+}
+.navbar
+{
+    background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1));
+    height: 57px;
+    margin-top: 0px;
+    display :flex;
+    align-items:center; 
+    justify-content: space-between;
+    
+
+}
+.nav-title
+{
+    font-weight: 200px;
+    color: #f4f6f9;
+    padding-left: 30px;
+}
+
+a
+{
+    text-decoration: none;
+    
+}
+a:hover{
+    text-decoration: underline;
+}
+.help
+{
+    text-decoration: none;
+}
+footer
+{
+    height:2rem;
+    background-color: rgb(217 119 6 / var(--tw-bg-opacity, 1));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
